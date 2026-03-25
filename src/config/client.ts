@@ -30,8 +30,8 @@ export const client = {
   twitter: "",
 
   // Reviews
-  googleRating: "5.0",
-  reviewCount: "0",
+  googleRating: "5",
+  reviewCount: "7",
 
   // Services
   services: [
@@ -79,9 +79,13 @@ export const client = {
 
   // Reviews — placeholder
   reviews: [
-    { name: "Happy Customer", rating: 5, text: "Excellent work, very professional team. Would highly recommend to anyone looking for quality landscaping.", date: "2025" },
-    { name: "Satisfied Client", rating: 5, text: "Transformed our garden completely. Great communication throughout the project.", date: "2025" },
-    { name: "Local Resident", rating: 5, text: "Reliable, punctual and the finished result exceeded our expectations.", date: "2025" },
+    { name: "Sam Hitchcock", rating: 5, text: "The majority of staff are friendly, the steam room and pool are nice. The gym has a nice variety of machines, some are in need of repair on the padding but overall good. If joining i highly recommend recording the interaction as they can be …  ", date: "6 months ago" },
+    { name: "Veijo Sinerva", rating: 5, text: "Been a member nearly a year. Pretty good gym with swimming pool and a steam room. Overall good vibes nice staff for sure! Would be 5 stars but equipment is outdated. ", date: "3 months ago" },
+    { name: "Lawrence Clark", rating: 5, text: "DONT GO TO THIS GYM  There was no air con for months. Every other week a new machine breaks. There is …  ", date: "5 months ago" },
+    { name: "Andrew AST", rating: 5, text: "5 Stars – Great Experience at Everlast Gym Canterbury  I visited Everlast Gym in Canterbury on a bank holiday Monday using their free …  ", date: "9 months ago" },
+    { name: "beth fuller", rating: 5, text: "Really loved my time at this gym. However it was cancelling my membership that was the issue. …  ", date: "7 months ago" },
+    { name: "Hakan OZLU", rating: 5, text: "It was extremely hot in the gym today and they didn’t turn on the air conditioning. It was really uncomfortable to work out in this heat. For a gym of this size and brand, you would expect proper ventilation and climate control, especially during hot", date: "8 months ago" },
+    { name: "xValkyriee v", rating: 5, text: "If I could rate this gym zero stars, I would. I’ve been to a few amount of gyms, and by far this is the worst one I have ever signed up to. To begin with, the gym is absolutely vile with the toilets being clogged up by human faeces or the …  ", date: "8 months ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
 
   // SEO
